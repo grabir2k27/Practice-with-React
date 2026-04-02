@@ -15,8 +15,10 @@ function App() {
       <Developer name="Abir" tech="JS"></Developer>
       <Developer name="Arif" tech="TS"></Developer>
       <Device brand="Apple" price="70000"></Device>
-      <Device company="Samsung" price="40000"></Device>
-      <Device company="Nokia" price="35000"></Device>
+      <Device brand="Samsung" price="40000"></Device>
+      <Device brand="Nokia" price="35000"></Device>
+      <Player Name="Tamim" Runs="3000"></Player>
+      <Player Name="Sakib" Runs="4000"></Player>
       {/* <Person></Person>
       <Sports></Sports>
       
@@ -65,11 +67,23 @@ function Device(props){
     }}>
 
     <h3>IPHONE: {props.brand}</h3>
-    <h3>SAMSUNG: {props.company}</h3>
-    <h3>NOKIA: {props.company}</h3>
+    <h3>SAMSUNG: {props.brand}</h3>
+    <h3>NOKIA: {props.brand}</h3>
     </div>
 
   ) 
+}
+
+function Player({Name, Runs}){
+  return (
+    <div style={{
+      border: '2px solid red',
+      borderRadius:'30px'
+    }}>
+      <h3>Name:{Name}</h3>
+      <h2>Runs:{Runs}</h2>
+    </div>
+  )
 }
 
 function Pet() {
